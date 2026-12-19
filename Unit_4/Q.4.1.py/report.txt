@@ -1,0 +1,16 @@
+========== LOG ANALYSIS REPORT ==========
+Total lines      : 22
+Total words      : 135
+Total characters : 1093
+
+Severity counts
+INFO    : 13
+WARNING : 5
+ERROR   : 4
+
+Top 5 most frequent words (in messages)
+successful : 7
+database : 6
+connection : 6
+user : 5
+server : 5
